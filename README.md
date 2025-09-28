@@ -89,3 +89,44 @@ sua resposta à última pergunta do teste.
 Teste
 Documentação do Pgzero - https://pygame-zero.readthedocs.io/en/stable/
 Sprits and Sounds - https://kenney.nl/assets
+
+ATENÇÃO NÃO FORAM USADOS SPRITS E Sounds do kenney pela limitação dele, mas todos os usados são free ou feitos por mim. 
+# Coffee & Brownies Adventure ☕🍫
+
+Um jogo de plataforma feito em **Python** usando **Pygame Zero**.
+
+---
+
+## 🎮 Como jogar
+
+### 1. Instale o Python  
+Baixe e instale o [Python 3.11+](https://www.python.org/downloads/).
+
+### 2. Instale o Pygame Zero  
+No terminal / prompt de comando, rode:  
+bash
+pip install pgzero
+3. Execute o jogo
+bash
+pip install pgzero
+
+🚀 Controles
+Setas esquerda / direita ou A / D → mover
+
+Espaço ou Seta para cima → pular
+
+Mouse → clicar nos botões do menu (Start, Exit, Back etc.)
+
+📂 Sobre este repositório
+Esse repositório contém o código-fonte completo do jogo, incluindo:
+
+Scripts Python com a lógica do jogo (classes Player, Enemy, Boss etc.)
+
+Assets (sprites, sons) compatíveis com Pygame Zero
+
+📜 Créditos
+Desenvolvido por Thaif27 com ❤️
+Feito inteiramente em Python + Pygame Zero.
+
+💡 Observações
+Não há imagens incluídas neste README para manter o foco no código.
