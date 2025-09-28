@@ -125,7 +125,7 @@ Scripts Python com a lógica do jogo (classes Player, Enemy, Boss etc.)
 Assets (sprites, sons) compatíveis com Pygame Zero
 
 📜 Créditos
-Desenvolvido por Thaif27 com ❤️
+Desenvolvido por Thaif Ramon Paiva 
 Feito inteiramente em Python + Pygame Zero.
 
 💡 Observações
